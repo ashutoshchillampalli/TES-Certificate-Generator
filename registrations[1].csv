@@ -1,0 +1,32 @@
+name,email,year,branch
+Aarav Sharma,aarav@example.test,1,CSE
+Diya Patel,diya@example.test,1,ECE
+Kabir Rao,kabir@example.test,2,IT
+Meera Nair,meera@example.test,1,MSC
+Rohan Verma,rohan@example.test,2,CSE
+Ananya Iyer,ananya@example.test,3,ECE
+Vivaan Gupta,vivaan@example.test,1,CSE
+Ishita Reddy,ishita@example.test,2,MSC
+Arjun Menon,arjun@example.test,1,IT
+Saanvi Shah,saanvi@example.test,2,CSE
+Aditya Kulkarni,aditya@example.test,3,ECE
+Myra Joshi,myra@example.test,1,MSC
+Krish Malhotra,krish@example.test,2,IT
+Aadhya Singh,aadhya@example.test,1,CSE
+Reyansh Das,reyansh@example.test,2,ECE
+Sara Thomas,sara@example.test,3,MSC
+Atharv Jain,atharv@example.test,1,IT
+Kiara Bose,kiara@example.test,2,CSE
+Devansh Kapoor,devansh@example.test,1,ECE
+Tara Chatterjee,tara@example.test,3,IT
+Ibrahim Khan,ibrahim@example.test,2,MSC
+Nitya Prasad,nitya@example.test,1,CSE
+Veer Sinha,veer@example.test,2,ECE
+Aarav Sharma, AARAV@EXAMPLE.TEST ,1,CSE
+,,,
+,incomplete@example.test,,
+Prisha Rao,prisha@example.test,1,IT
+Dhruv Bhatia,dhruv@example.test,2,CSE
+Anika Fernandes,anika@example.test,3,ECE
+Shaurya Choudhary,shaurya@example.test,1,MSC
+Aaradhya Mukherjee,aaradhya@example.test,2,IT
